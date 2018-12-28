@@ -19,6 +19,10 @@ photon-pathfinding-service  --eth-rpc-endpoint ws://192.168.124.13:5555  --regis
 - `registry-contract-address` 合约地址
 - `port` 端口
 
+在使用pfs服务的时候，photon 启动必须加上：
+- `fee` 收费
+- `pfs` pfs服务地址
+
 ## 公共接口
 
 ###   GET /api/1/pfs/*(channel_identifier)*
