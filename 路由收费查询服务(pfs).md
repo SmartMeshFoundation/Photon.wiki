@@ -1,5 +1,21 @@
 # 路由查询服务
 
+<!-- @import "[TOC]" {cmd="toc" depthFrom=1 depthTo=6 orderedList=false} -->
+
+<!-- code_chunk_output -->
+
+* [路由查询服务](#路由查询服务)
+	* [安装](#安装)
+	* [公共接口](#公共接口)
+		* [GET /api/1/pfs/*(channel_identifier)*](#get-api1pfschannel_identifier)
+		* [PUT /pfs/1/*(peer_address)*/balance](#put-pfs1peer_addressbalance)
+		* [GET /pfs/1/account_rate/*(peer_address)*](#get-pfs1account_ratepeer_address)
+		* [GET /pfs/1/token_rate/*(token_address)*/*(peer_address)*](#get-pfs1token_ratetoken_addresspeer_address)
+		* [GET /pfs/1/channel_rate/*(channel_identifier)*/*(peer_address)*](#get-pfs1channel_ratechannel_identifierpeer_address)
+		* [POST /pfs/1/paths](#post-pfs1paths)
+
+<!-- /code_chunk_output -->
+
 一种集中式的路由查询服务，为光子网络提供最低费率路径。
 
 ## 安装
