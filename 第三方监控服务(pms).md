@@ -135,7 +135,7 @@ echo "quit ok"
 {
     "channel_identifier": "0x2f6418b01422de6cc84fd52e4378fc4449436aeadf69dd543e79e87ee38b6dc8",
     "open_block_number": 4392735,
-    "token_network_address": "0x445b92d89e21bea3510597a12fefa037718017c1",
+    "token_address": "0x445b92d89e21bea3510597a12fefa037718017c1",
     "partner_address": "0x31ddac67e610c22d19e887fb1937bee3079b56cd",
     "update_transfer": {
         "nonce": 2,
@@ -202,7 +202,7 @@ echo "quit ok"
 {
     "channel_identifier": "0x2f6418b01422de6cc84fd52e4378fc4449436aeadf69dd543e79e87ee38b6dc8",
     "open_block_number": 4392735,
-    "token_network_address": "0x445b92d89e21bea3510597a12fefa037718017c1",
+    "token_address": "0x445b92d89e21bea3510597a12fefa037718017c1",
     "partner_address": "0x31ddac67e610c22d19e887fb1937bee3079b56cd",
     "update_transfer": {
         "nonce": 2,
@@ -257,7 +257,7 @@ Bob与互联网断开，处于离线状态。如果Bob通过pms进行了委托�
         "ChannelIdentifier": "L2QYsBQi3mzIT9UuQ3j8RElDaurfad1UPnnofuOLbcg=",
         "OpenBlockNumber": 4392735,
         "SettleBlockNumber": 0,
-        "TokenNetworkAddress": "0x445b92d89e21bea3510597a12fefa037718017c1",
+        "TokenAddress": "0x445b92d89e21bea3510597a12fefa037718017c1",
         "Time": "2018-09-20T16:42:40.411800993+08:00",
         "TxTime": "0001-01-01T00:00:00Z",
         "TxBlockNumber": 0,
@@ -268,7 +268,7 @@ Bob与互联网断开，处于离线状态。如果Bob通过pms进行了委托�
         "Content": {
             "channel_identifier": "0x2f6418b01422de6cc84fd52e4378fc4449436aeadf69dd543e79e87ee38b6dc8",
             "open_block_number": 4392735,
-            "token_network_address": "0x445b92d89e21bea3510597a12fefa037718017c1",
+            "token_address": "0x445b92d89e21bea3510597a12fefa037718017c1",
             "partner_address": "0x31ddac67e610c22d19e887fb1937bee3079b56cd",
             "update_transfer": {
                 "nonce": 2,
@@ -308,7 +308,7 @@ Alice和Bob通道内有一个Bob声明放弃了的锁。Alice离线，并且提�
 {
     "channel_identifier": "0x2f6418b01422de6cc84fd52e4378fc4449436aeadf69dd543e79e87ee38b6dc8",
     "open_block_number": 4399083,
-    "token_network_address": "0x445b92d89e21bea3510597a12fefa037718017c1",
+    "token_address": "0x445b92d89e21bea3510597a12fefa037718017c1",
     "partner_address": "0xf0f6e53d6bbb9debf35da6531ec9f1141cd549d5",
     "update_transfer": {
         "nonce": 0,
