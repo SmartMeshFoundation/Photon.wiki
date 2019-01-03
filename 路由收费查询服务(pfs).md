@@ -38,7 +38,9 @@ photon-pathfinding-service  --eth-rpc-endpoint ws://192.168.124.13:5555  --regis
 在使用pfs服务的时候，photon 启动必须加上：
 - `fee` 收费
 - `pfs` pfs服务地址
-
+### 缺省地址
+- Spectrum 主网 http://transport01.smartmesh.cn:7000
+- Spectrum 测试网 http://transport01.smartmesh.cn:7001
 ## 公共接口
 
 ###   GET /api/1/pfs/*(channel_identifier)*
