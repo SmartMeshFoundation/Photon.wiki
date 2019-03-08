@@ -49,7 +49,7 @@ photonmonitoring --datadir=.photonmonitoring --eth-rpc-endpoint ws://192.168.124
 - `password-file` 私钥密码
 - `smt` token
 
-### 缺省地址
+### 服务地址
 - Spectrum 主网 http://transport01.smartmesh.cn:7003
 - Spectrum 测试网 http://transport01.smartmesh.cn:7004
 
