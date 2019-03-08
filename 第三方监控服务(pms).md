@@ -49,6 +49,10 @@ photonmonitoring --datadir=.photonmonitoring --eth-rpc-endpoint ws://192.168.124
 - `password-file` 私钥密码
 - `smt` token
 
+### 缺省地址
+- Spectrum 主网 http://transport01.smartmesh.cn:7003
+- Spectrum 测试网 http://transport01.smartmesh.cn:7004
+
 ## 怎么使用PMS
 
 下面我们通过一个实例来说明怎么使用pms
