@@ -73,7 +73,7 @@ pms节点|0x6b9e4d89ee3828e7a477ea9aa7b62810260e27e9
 photonmonitoring  --datadir=.photonmonitoring --eth-rpc-endpoint ws://127.0.0.1:5555  --address="0x6b9e4d89ee3828e7a477ea9aa7b62810260e27e9" --keystore-path ~/.ethereum/keystore --registry-contract-address 0x4dc3388E72e45E99061Ec4Fe17Db2ebfe3B4341f  --password-file /home/niexin/niexin/data.txt  --smt  0xc0dfdD7821c762eF38F86225BD45ff4e912fFA20
 echo "quit ok"
 ```
-*pfs默认监听端口 : 6000*  
+*pms默认监听端口 : 6000*  
 
 **启动代理收费节点**
 ```sh
@@ -105,7 +105,7 @@ echo "quit ok"
 **场景:**
 `Alice`和`Bob`之间有一个支付通道，但有些特殊的原因，在接下来的几天里，`Bob`会离线处于无网状态。当`Bob`离线期间，如果`Alice`关闭了他们之间的通道，那么`Bob`如何及时更新`balance_proof`从而确保自身的资产安全？
 
-这正是pfs需要做的事情。
+这正是pms需要做的事情。
 
 当`Bob`预计未来将会离线，他可以选择通过委托第三方服务来更新`balance_proof`，一旦`Bob`离线后，pms监控到通道对方`Alice`关闭通道，那么pms就会代替`Bob`更新提交`balance_proof`,从而确保`Bob`通道内的自己安全。
 
