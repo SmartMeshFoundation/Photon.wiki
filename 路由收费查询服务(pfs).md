@@ -27,7 +27,7 @@ go install
 ```
 启动服务
 ```sh
-photon-pathfinding-service  --eth-rpc-endpoint ws://192.168.124.13:5555  --registry-contract-address  0x3400aa968662Cfb6f7ea911Cd18254350e0C3d21  --port  9001  --verbosity 5
+photon-pathfinding-service  --eth-rpc-endpoint ws://192.168.124.13:28546 --registry-contract-address  0x3400aa968662Cfb6f7ea911Cd18254350e0C3d21  --port  9001  --verbosity 5
 ```
 参数: 
 
