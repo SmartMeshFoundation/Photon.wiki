@@ -131,6 +131,9 @@ echo "quit ok"
 #### 2. Bob查询需要向pms提交的委托信息
 接口：
 `GET: /api/<version>/thirdparty/<channel_address>/<thirdparty_address>` 
+
+`func (a *API) ChannelFor3rdParty(channelIdentifier, thirdPartyAddress string) (result string)`
+
 例子：  
 `GET http://127.0.0.1:5003/api/1/thirdparty/0x2f6418b01422de6cc84fd52e4378fc4449436aeadf69dd543e79e87ee38b6dc8/0x6B9E4D89EE3828e7a477eA9AA7B62810260e27E9`  
 
