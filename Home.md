@@ -1,9 +1,9 @@
 Welcome to the Photon wiki!
 
-photon 1.0版已正式发布，相关文档包括手机接口文档、RESTFULAPI 文档、第三方监控服务文档以及第三方路由服务文档。
+photon 1.1版已正式发布，相关文档包括手机接口文档、RESTFULAPI 文档、第三方监控服务文档以及第三方路由服务文档。
 
 
-0.6版合约地址如下：
+当前版本合约地址如下：
 
 Specrum 主链:
 
