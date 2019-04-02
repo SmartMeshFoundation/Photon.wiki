@@ -12,3 +12,12 @@ RegistryAddress=0x08b7d79ec4ebd53e5b89c7c062cc64bb09d063e3
 Specrum 测试链:
 
 RegistryAddress=0xc479184abeb8c508ee96e4c093ee47af2256cbbf
+
+
+Spectrum主链 SMTToken地址:
+
+0x50839B01D28390048616C8f28dD1A21CF3CacbfF
+
+对应的TokenNetwork地址:
+
+0x08b7d79ec4ebd53e5b89c7c062cc64bb09d063e3
