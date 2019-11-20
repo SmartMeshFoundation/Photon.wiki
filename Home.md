@@ -21,4 +21,5 @@ Spectrum主链 SMTToken地址:
 对应的测试链SMTToken地址:
 
 0x856a930aA62868bcEaA4B2cB266E465bAE45a4a9
+
 说明：为了保证安全，同一个账户只能同时启动一个节点，Photon暂时没有提供节点数据导入导出功能.
