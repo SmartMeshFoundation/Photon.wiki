@@ -220,7 +220,13 @@ echo "quit ok"
         "non_closing_signature": "aJeOYwRShmkXUBdVTUEKoi5HKKElxn3NfcM8zCRGPcdYJPMv/u+tz9gS3vkb6ypGyvfn1yzKOU1vax3C5/vGMRw="
     },
     "unlocks": null,
-    "punishes": null
+    "punishes": null,
+    "secrets":[
+    {
+  "secret":"",0x95bc4df4eb9c04c374138083f6bdc2a037fc04922984c7500e1fff4b1e90ed8d
+  "register_block":3501127
+  }
+]
 }
 ```
 返回： 
@@ -289,11 +295,19 @@ Bob与互联网断开，处于离线状态。如果Bob通过pms进行了委托�
                 "TxHash": "0x0000000000000000000000000000000000000000000000000000000000000000"
             },
             "unlocks": null,
-            "punishes": null
+            "punishes": null,
+            "secrets":[
+           {
+        "secret":"",0x95bc4df4eb9c04c374138083f6bdc2a037fc04922984c7500e1fff4b1e90ed8d
+        "register_block":3501127
+           }
+]
         }
     }
 }
 ```
+
+说明：最新版本增加委托注册功能，节点会在每次交易后将拥有的所有secret委托给PMS，防止下线时secret过期导致部分拥有secret的中转交易无法解锁。
 
 #### 8.结算通道
 通道结算后，Bob上线后可以去链上查看资产是否正确
